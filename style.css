@@ -1,0 +1,393 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f5f1eb;
+  position: static;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #f5f1eb;
+  padding: 20px 0;
+  border-bottom: 1px solid #ddd;
+  z-index: 1000;
+  height: 80px;
+}
+
+.nav-container {
+  width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  height: 40px;
+}
+
+.logo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+}
+
+.logo-subtitle {
+  font-size: 12px;
+  font-weight: normal;
+  display: block;
+  margin-top: -5px;
+}
+
+.nav-menu {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 15px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.order-btn {
+  position: absolute;
+  top: 5px;
+  right: 0;
+  background-color: #8b4513;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+.main-content {
+  margin-top: 80px;
+  position: relative;
+}
+
+.hero {
+  background-color: #f5f1eb;
+  height: 600px;
+  position: relative;
+}
+
+.hero-content {
+  width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  height: 100%;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50px;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.hero-subtitle {
+  font-size: 14px;
+  color: #8b4513;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-description {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+  max-width: 400px;
+}
+
+.hero-btn {
+  background-color: #8b4513;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 16px;
+  display: inline-block;
+}
+
+
+
+.sticky-title {
+  position: relative;
+  top: 80px;
+  background-color: #f5f1eb;
+  padding: 20px 0;
+  text-align: center;
+  z-index: 100;
+  border-bottom: 2px solid #8b4513;
+}
+
+.why-choose {
+  padding: 80px 0;
+  background-color: #f5f1eb;
+  position: relative;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.section-description {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 50px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.features {
+  position: relative;
+  height: 400px;
+}
+
+.feature-item {
+  width: 350px;
+  position: absolute;
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.feature-item:nth-child(1) {
+  top: 0;
+  left: 0;
+}
+
+.feature-item:nth-child(2) {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.feature-item:nth-child(3) {
+  top: 0;
+  right: 0;
+}
+
+.feature-image {
+  width: 100%;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.feature-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(139, 69, 19, 0.3),
+    rgba(210, 105, 30, 0.3)
+  );
+}
+
+.feature-image.artisan {
+  position: relative;
+  top: -50%;
+  background-image: url("/assets/artisan.jpeg");
+}
+
+.feature-image.pastries {
+  background-image: url("/assets/sweeti.jpeg");
+}
+
+.feature-image.cakes {
+  background-image: url("/assets/custom.jpeg");
+}
+
+.feature-content {
+  padding: 30px 20px;
+  position: relative;
+}
+
+.feature-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.feature-text {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.feature-btn {
+  background-color: #8b4513;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.visit-section {
+  padding: 80px 0;
+  background-color: white;
+  position: relative;
+}
+
+.visit-content {
+  width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  height: 400px;
+}
+
+.visit-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  padding-right: 50px;
+}
+
+.visit-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.visit-text {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.visit-btn {
+  background-color: #8b4513;
+  color: white;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 25px;
+  font-size: 16px;
+  display: inline-block;
+}
+
+.visit-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+}
+
+.gallery-grid {
+  position: relative;
+  height: 320px;
+}
+
+.gallery-item {
+  width: 48%;
+  height: 150px;
+  background-color: #ddd;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+}
+
+.gallery-item:nth-child(1) {
+  top: 0;
+  left: 0;
+}
+
+.gallery-item:nth-child(2) {
+  top: 0;
+  right: 0;
+}
+
+.gallery-item:nth-child(3) {
+  bottom: 0;
+  left: 0;
+}
+
+.gallery-item:nth-child(4) {
+  bottom: 0;
+  right: 0;
+}
+
+.gallery-item.item1 {
+  background-image: url("/assets/visit1.jpeg");
+}
+
+.gallery-item.item2 {
+  background-image: url("/assets/visit2.jpeg");
+}
+
+.gallery-item.item3 {
+  background-image: url("/assets/visit3.jpeg");
+}
+
+.gallery-item.item4 {
+  background-image: url("/assets/visit4.jpeg");
+}
+.whatsapp-btn {
+  position: fixed;
+  bottom: 60px;
+  right: 60px;
+  width: 60px;
+  height: 60px;
+  z-index: 1001;
+}
+
+.whatsapp-icon {
+  width:100px;
+  height: 100px;
+  background-color: #8b4513;
+  mask: url("/assets/wa.png") no-repeat center;
+  -webkit-mask: url('/assets/wa.png') no-repeat center;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+}
